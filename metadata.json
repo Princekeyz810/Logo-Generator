@@ -1,0 +1,5 @@
+{
+  "name": "Princekeyz SVG Logo Generator",
+  "description": "An AI-powered application that generates a custom SVG logo for the name 'Princekeyz' based on a user's style description. Users can instantly view and copy the generated SVG code.",
+  "requestFramePermissions": []
+}
